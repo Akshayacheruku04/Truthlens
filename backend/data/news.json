@@ -1,0 +1,38 @@
+[
+  {
+    "news_id": "diabetes-cure",
+    "headline": "Scientists discovered permanent cure for diabetes - Type 1 and Type 2 fully reversible!",
+    "source": "HealthTruthDaily Blog / Facebook Post",
+    "url": "https://healthtruthdaily.com/scientists-discover-diabetes-cure",
+    "bias": "High (Sensationalist/Alternative health bias)",
+    "emotional_manipulation": "High (creates false hope, uses words like 'miracle' and 'conspiracy')",
+    "clickbait_score": 95,
+    "truth_score": 30,
+    "credibility_rating": "Very Low",
+    "explanation_summary": "The headline is highly exaggerated and misleading. While researchers have made progress in stem cell therapy and islet cell transplantation in lab mice, there is no permanent or universal cure for either Type 1 or Type 2 diabetes in humans. The disease can be managed, but not fully reversed overnight by a single 'miracle' cure."
+  },
+  {
+    "news_id": "december-darkness",
+    "headline": "NASA Confirms: Earth will experience 15 days of total darkness in December 2026!",
+    "source": "Viral News Network / WhatsApp forward",
+    "url": "https://viralnewsnet.com/nasa-confirms-15-days-darkness",
+    "bias": "Neutral (just fake clickbait)",
+    "emotional_manipulation": "High (triggers fear and panic)",
+    "clickbait_score": 100,
+    "truth_score": 0,
+    "credibility_rating": "Zero",
+    "explanation_summary": "This is a recurring internet hoax that has been debunked repeatedly since 2012. NASA has never made any statement claiming the Earth will go dark. The solar storms and planetary alignments mentioned in the article are physically impossible and scientifically absurd."
+  },
+  {
+    "news_id": "who-covid-guidelines",
+    "headline": "WHO Updates Guidelines: Mask mandates no longer required in low-risk public settings.",
+    "source": "Global Health Bulletin / Reuters Wire",
+    "url": "https://reuters.com/who-updates-mask-guidelines",
+    "bias": "None / Balanced",
+    "emotional_manipulation": "Low (straightforward reporting)",
+    "clickbait_score": 15,
+    "truth_score": 98,
+    "credibility_rating": "High",
+    "explanation_summary": "This report is highly credible. The World Health Organization released official documentation updating its mask-wearing guidelines, recommending masks primarily in crowded, indoor, or poorly ventilated spaces, and leaving public outdoor mask wear to local jurisdiction discretion based on case numbers."
+  }
+]

@@ -1,0 +1,64 @@
+[
+  {
+    "news_id": "diabetes-cure",
+    "supporting_sources": [
+      {
+        "source": "Nature Biotechnology",
+        "detail": "Reported on stem-cell derived islet cell transplant success in *mice models*, demonstrating insulin independence for 150 days."
+      }
+    ],
+    "contradicting_sources": [
+      {
+        "source": "World Health Organization (WHO)",
+        "detail": "Diabetes remains a chronic disease. Management focuses on lifestyle, insulin, and blood glucose control. No universal cure exists."
+      },
+      {
+        "source": "American Diabetes Association (ADA)",
+        "detail": "Clarified that clinical trials for islet transplantation are experimental and restricted to severe Type 1 cases with frequent hypoglycemia unawareness. Not a generalized cure."
+      },
+      {
+        "source": "Reuters Fact Check",
+        "detail": "Debunked viral posts claiming a herbal tea or simple injection cures diabetes. Labeled claims as 'Misleading and medically dangerous'."
+      }
+    ],
+    "fact_check_summary": "While mouse-model trials are promising, translating stem-cell therapy to safe, long-term human solutions will take years of clinical trials. Any claims of an immediate, simple cure are false."
+  },
+  {
+    "news_id": "december-darkness",
+    "supporting_sources": [],
+    "contradicting_sources": [
+      {
+        "source": "NASA Press Office",
+        "detail": "Official statement: 'NASA has released no such statement regarding 15 days of darkness. The Earth will experience standard seasonal changes.'"
+      },
+      {
+        "source": "Snopes Fact Check",
+        "detail": "Classified as 'False'. Traced the hoax back to a fake news site in 2012 that creates sensationalist headlines to farm ad clicks."
+      },
+      {
+        "source": "BBC News",
+        "detail": "Published an article detailing the science of why solar storms cannot block out sunlight for consecutive days."
+      }
+    ],
+    "fact_check_summary": "The claim is an absolute fabrication. The sun will continue its standard cycle, and no astronomical alignments are scheduled to block sunlight in December."
+  },
+  {
+    "news_id": "who-covid-guidelines",
+    "supporting_sources": [
+      {
+        "source": "WHO Guidelines Document",
+        "detail": "Official PDF published on WHO website detailing risk-based mask recommendations."
+      },
+      {
+        "source": "Reuters News",
+        "detail": "Verified and reported the change immediately following the WHO media briefing."
+      },
+      {
+        "source": "BBC Health",
+        "detail": "Analyzed what the new guidelines mean for global travellers and low-risk populations."
+      }
+    ],
+    "contradicting_sources": [],
+    "fact_check_summary": "The guidelines are official and verified. The World Health Organization has transitioned from blanket emergency recommendations to localized risk-based management strategies."
+  }
+]

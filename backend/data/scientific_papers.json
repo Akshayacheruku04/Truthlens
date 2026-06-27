@@ -1,0 +1,68 @@
+[
+  {
+    "paper_id": "curcumin-bio-2019",
+    "claim_id": "turmeric-cancer",
+    "title": "Bioavailability of Curcumin and Its Clinical Implications in Cancer Therapeutics",
+    "authors": "L. Prasad, K. Sharma, et al.",
+    "journal": "Cancer Research and Treatment",
+    "year": 2019,
+    "key_findings": "Curcumin exhibits low aqueous solubility, rapid metabolism, and poor systemic bioavailability. Oral doses up to 8g per day in clinical trials failed to produce therapeutic blood levels required to treat tumors directly.",
+    "doi": "10.4143/crt.2018.452",
+    "type": "Review Paper"
+  },
+  {
+    "paper_id": "curcumin-review-2017",
+    "claim_id": "turmeric-cancer",
+    "title": "The Essential Medicinal Chemistry of Curcumin: Miniperspective",
+    "authors": "Nelson, K. M., Dahlin, J. L., et al.",
+    "journal": "Journal of Medicinal Chemistry",
+    "year": 2017,
+    "key_findings": "Curcumin is a PAINS (pan-assay interference compound) and IMPS (invalid metabolic panacea candidate). It shows positive results in laboratory assays by disrupting membranes rather than specific receptor binding, explaining the discrepancy between in vitro and human trial results.",
+    "doi": "10.1021/acs.jmedchem.6b00975",
+    "type": "Chemistry Study"
+  },
+  {
+    "paper_id": "ashwagandha-cortisol-2012",
+    "claim_id": "ashwagandha-safe",
+    "title": "A Prospective, Randomized Double-Blind, Placebo-Controlled Study of Safety and Efficacy of Ashwagandha Root in Reducing Stress and Anxiety in Adults",
+    "authors": "Chandrasekhar, K., Kapoor, J., et al.",
+    "journal": "Indian Journal of Psychological Medicine",
+    "year": 2012,
+    "key_findings": "A high-concentration full-spectrum extract of Ashwagandha root safely and effectively improves an individual's resistance toward stress. Serum cortisol levels were substantially reduced in the ashwagandha group compared to placebo, with minor self-limiting side effects.",
+    "doi": "10.4103/0253-7176.106022",
+    "type": "RCT"
+  },
+  {
+    "paper_id": "ashwagandha-liver-2020",
+    "claim_id": "ashwagandha-safe",
+    "title": "Ashwagandha-Induced Liver Injury: A Case Series from the US Drug-Induced Liver Injury Network",
+    "authors": "Phillips, J. R., et al.",
+    "journal": "Hepatology Communications",
+    "year": 2020,
+    "key_findings": "Identified cases of acute cholestatic or mixed liver injury following ashwagandha supplement use. Injury occurred within 2-12 weeks of starting. Liver function tests normalized in all cases upon discontinuation.",
+    "doi": "10.1002/hep4.1560",
+    "type": "Case Study"
+  },
+  {
+    "paper_id": "honey-pediatric-cough-2018",
+    "claim_id": "honey-cough",
+    "title": "Honey for acute cough in children: Systematic Review and Meta-analysis",
+    "authors": "Oduwole, O., Meremikwu, M. M., et al.",
+    "journal": "Cochrane Database of Systematic Reviews",
+    "year": 2018,
+    "key_findings": "Honey probably relieves cough symptoms more than placebo or no treatment, and may be similar to dextromethorphan in reducing cough frequency. It should not be recommended for infants under 1 year of age due to risk of botulism.",
+    "doi": "10.1002/14651858.CD007094.pub5",
+    "type": "Systematic Review"
+  },
+  {
+    "paper_id": "lemon-juice-metabolism-2021",
+    "claim_id": "lemon-water-fat",
+    "title": "Effect of Citrus Lemon Juice on Metabolic Profiles: A Systematic Review of Clinical Trials",
+    "authors": "Gomez, S., et al.",
+    "journal": "Journal of Clinical Nutrition and Metabolic Care",
+    "year": 2021,
+    "key_findings": "Citrus juices alter urinary citrate levels but do not show any significant impact on lipid oxidation, fat mass index, or resting metabolic rate in controlled human trials.",
+    "doi": "10.1097/MCO.0000000000000780",
+    "type": "Systematic Review"
+  }
+]

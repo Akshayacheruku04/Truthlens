@@ -1,0 +1,50 @@
+[
+  {
+    "food_id": "nutella",
+    "name": "Nutella Hazelnut Spread",
+    "serving_size": "37g (2 Tbsp)",
+    "calories": 200,
+    "sugar": 21,
+    "protein": 2,
+    "fat": 11,
+    "saturated_fat": 3.5,
+    "fiber": 1,
+    "sodium": 15,
+    "preservatives": "None",
+    "artificial_colors": "None",
+    "artificial_sweeteners": "None",
+    "additives": ["Lecithin (soy-based emulsifier)", "Vanillin (artificial flavor)"]
+  },
+  {
+    "food_id": "oat-milk",
+    "name": "Oatly Original Oat Milk",
+    "serving_size": "240ml (1 cup)",
+    "calories": 120,
+    "sugar": 7,
+    "protein": 3,
+    "fat": 5,
+    "saturated_fat": 0.5,
+    "fiber": 2,
+    "sodium": 100,
+    "preservatives": "None",
+    "artificial_colors": "None",
+    "artificial_sweeteners": "None",
+    "additives": ["Dipotassium Phosphate (acidity regulator)", "Calcium Carbonate", "Tricalcium Phosphate"]
+  },
+  {
+    "food_id": "diet-coke",
+    "name": "Diet Coke",
+    "serving_size": "330ml (1 Can)",
+    "calories": 0,
+    "sugar": 0,
+    "protein": 0,
+    "fat": 0,
+    "saturated_fat": 0,
+    "fiber": 0,
+    "sodium": 40,
+    "preservatives": "Sodium Benzoate",
+    "artificial_colors": "Caramel Color (Class IV)",
+    "artificial_sweeteners": "Aspartame, Acesulfame Potassium",
+    "additives": ["Phosphoric Acid", "Caffeine", "Citric Acid", "Phenylalanine"]
+  }
+]

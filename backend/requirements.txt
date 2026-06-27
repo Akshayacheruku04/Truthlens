@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+chromadb
+sentence-transformers
+pillow
+beautifulsoup4
+python-multipart
+requests
+pydantic
+python-dotenv
+google-generativeai
+bcrypt

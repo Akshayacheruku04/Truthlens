@@ -1,0 +1,108 @@
+[
+  {
+    "id": "dyson-airwrap",
+    "name": "Dyson Airwrap Multi-Styler Complete",
+    "brand": "Dyson",
+    "description": "A high-end multi-styler designed for styling hair with air, not extreme heat. Uses Coanda airflow to curl, shape, and hide flyaways.",
+    "category": "Beauty & Personal Care",
+    "price": 49900,
+    "currency": "INR",
+    "avg_market_price": 49000,
+    "historical_lowest": 44900,
+    "historical_highest": 49900,
+    "expected_fair_price": 45000,
+    "price_verdict": "Overpriced",
+    "materials": "High-grade polymer, ceramic elements",
+    "dimensions": "10.7 x 1.8 x 1.9 inches",
+    "specifications": "Power: 1300W, Cord Length: 8.5ft, Air Flow: 13.5 l/s, Temperature Settings: 3 heat, 3 speed",
+    "pros": ["Gentle on hair (no extreme heat)", "Highly versatile attachments", "Smooth, professional finish at home"],
+    "cons": ["Extremely expensive", "Steep learning curve for some hair types", "Bulky storage case"],
+    "repairability": "Low (requires official service center)",
+    "durability": "High (premium build quality)",
+    "long_term_issues": "Filter requires frequent cleaning to maintain airflow. Motor can cut out if filter is clogged.",
+    "verdict": "Recommended with caution",
+    "verdict_reasoning": "Excellent product that works as advertised without damaging hair, but the price tag is prohibitive for average users. Recommended only if styling is a daily necessity.",
+    "dupes": [
+      {
+        "name": "Philips Air Styler (BHA710/00)",
+        "similarity": 89,
+        "price": 5999,
+        "savings": 43901,
+        "tradeoffs": "Fewer attachments, less powerful motor, lacks intelligent heat control."
+      },
+      {
+        "name": "Shark FlexStyle Air Styling System",
+        "similarity": 95,
+        "price": 19999,
+        "savings": 29901,
+        "tradeoffs": "Slightly heavier, slightly noisier, but comparable heat styling performance."
+      }
+    ]
+  },
+  {
+    "id": "nike-air-force-1",
+    "name": "Nike Air Force 1 '07",
+    "brand": "Nike",
+    "description": "The classic hoops-inspired sneaker featuring crisp leather, bold colors, and the perfect amount of flash to make you shine.",
+    "category": "Apparel & Footwear",
+    "price": 7495,
+    "currency": "INR",
+    "avg_market_price": 7495,
+    "historical_lowest": 5999,
+    "historical_highest": 8295,
+    "expected_fair_price": 6999,
+    "price_verdict": "Worth Buying",
+    "materials": "Genuine leather upper, rubber sole",
+    "dimensions": "Standard sneaker sizing",
+    "specifications": "Nike Air cushioning, padded collar, perforated toe box",
+    "pros": ["Classic timeless style", "Very comfortable for daily wear", "Highly versatile matching"],
+    "cons": ["Creases easily at the toe", "Heavy compared to modern mesh running shoes", "Leather requires maintenance to stay white"],
+    "repairability": "Medium (cobbler-friendly sole and stitching)",
+    "durability": "High",
+    "long_term_issues": "Yellowing of the rubber midsole over time and standard creasing.",
+    "verdict": "Recommended",
+    "verdict_reasoning": "A staple sneaker that offers excellent durability, comfort, and iconic style for its price point.",
+    "dupes": [
+      {
+        "name": "Puma Shuffle Sneakers",
+        "similarity": 82,
+        "price": 2499,
+        "savings": 4996,
+        "tradeoffs": "Synthetic leather instead of genuine leather, less cushioned sole, faster wear-and-tear."
+      }
+    ]
+  },
+  {
+    "id": "nutella",
+    "name": "Nutella Hazelnut Spread with Cocoa",
+    "brand": "Ferrero",
+    "description": "A delicious hazelnut spread made with sugar, palm oil, hazelnuts, cocoa, skimmed milk powder, lecithin, and vanillin.",
+    "category": "Grocery",
+    "price": 450,
+    "currency": "INR",
+    "avg_market_price": 450,
+    "historical_lowest": 399,
+    "historical_highest": 480,
+    "expected_fair_price": 420,
+    "price_verdict": "Worth Buying",
+    "materials": "Food ingredients",
+    "dimensions": "750g Jar",
+    "specifications": "Hazelnuts (13%), Sugar (50%+), Cocoa (7.4%)",
+    "pros": ["Extremely delicious and iconic taste", "Smooth, creamy texture", "Highly versatile for snacks"],
+    "cons": ["Very high sugar content", "Contains palm oil (environmental and health concerns)", "Low protein/fiber content"],
+    "repairability": "N/A",
+    "durability": "Shelf life of 12 months",
+    "long_term_issues": "Excessive consumption can contribute to weight gain and blood sugar spikes.",
+    "verdict": "Recommended with caution",
+    "verdict_reasoning": "Tasty treat but should be consumed in moderation due to sugar and palm oil composition.",
+    "dupes": [
+      {
+        "name": "Pintola High Protein Hazelnut Cocoa Spread",
+        "similarity": 85,
+        "price": 349,
+        "savings": 101,
+        "tradeoffs": "Slightly less creamy, but contains organic whey protein and less sugar."
+      }
+    ]
+  }
+]

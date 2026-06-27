@@ -1,0 +1,125 @@
+[
+  {
+    "food_id": "nutella",
+    "name": "Nutella Hazelnut Spread",
+    "ingredients": ["Sugar", "Palm Oil", "Hazelnuts (13%)", "Skimmed Milk Powder (8.7%)", "Fat-Reduced Cocoa (7.4%)", "Soy Lecithin (Emulsifier)", "Vanillin (Artificial Flavor)"],
+    "health_score": 38,
+    "hidden_ingredients": [
+      {
+        "name": "Sugar & Palm Oil",
+        "claim": "Hazelnut Spread (implied hazelnut/cocoa core)",
+        "explanation": "Hazelnuts and cocoa together make up only ~20% of the product. The remaining 80% is primarily refined sugar and palm oil, which are listed as the first two ingredients by weight."
+      }
+    ],
+    "ingredient_explanations": [
+      {
+        "term": "Soy Lecithin",
+        "simplified": "An emulsifier extracted from soybeans. Used to bind water and oil together and prevent separation. Generally safe, but some with severe soy allergies may need to avoid."
+      },
+      {
+        "term": "Vanillin",
+        "simplified": "A synthetic flavor compound that mimics natural vanilla. Chemically identical to natural vanilla components, but cheaper. Perfectly safe in standard quantities."
+      },
+      {
+        "term": "Palm Oil",
+        "simplified": "A highly saturated fat used to create a smooth texture. Associated with higher LDL (bad) cholesterol and raised environmental concerns due to deforestation."
+      }
+    ],
+    "dietary_suitability": {
+      "suitable": ["Vegetarian", "Gluten-Free"],
+      "unsuitable": ["Vegan (contains milk)", "Diabetic Friendly (extremely high glycemic index)", "Keto (high carbs/sugar)", "Low Fat Diet"]
+    },
+    "healthier_alternatives": [
+      {
+        "name": "Pintola High Protein Hazelnut Cocoa Spread",
+        "benefits": "Contains whey protein, 50% less sugar, no palm oil."
+      },
+      {
+        "name": "The Butternut Co. Unsweetened Almond Butter",
+        "benefits": "100% almonds, zero added sugar, high in healthy monounsaturated fats."
+      },
+      {
+        "name": "Whole Truth Dark Chocolate Hazelnut Butter",
+        "benefits": "Sweetened only with dates, no palm oil, higher hazelnut percentage."
+      }
+    ]
+  },
+  {
+    "food_id": "oat-milk",
+    "name": "Oatly Original Oat Milk",
+    "ingredients": ["Oat Base (Water, Oats 10%)", "Rapeseed Oil", "Dipotassium Phosphate", "Calcium Carbonate", "Calcium Phosphates", "Iodised Salt", "Vitamins (D2, Riboflavin, B12)"],
+    "health_score": 72,
+    "hidden_ingredients": [
+      {
+        "name": "Maltose / Simple Sugars",
+        "claim": "No Added Sugar",
+        "explanation": "While there is no table sugar added, the enzymatic process of breaking down oats converts starches into maltose, a simple sugar with a high glycemic index (around 105). This can trigger quick blood glucose spikes."
+      }
+    ],
+    "ingredient_explanations": [
+      {
+        "term": "Dipotassium Phosphate",
+        "simplified": "A water-soluble salt used as a food additive to regulate acidity. It prevents dairy-free milks from curdling when added to hot coffee or tea."
+      },
+      {
+        "term": "Rapeseed Oil",
+        "simplified": "A plant-based oil used to add fat and creaminess to resemble cow's milk. Highly refined and contains Omega-6 fats, but generally recognized as safe."
+      }
+    ],
+    "dietary_suitability": {
+      "suitable": ["Vegetarian", "Vegan", "Lactose Intolerant Friendly", "Soy-Free"],
+      "unsuitable": ["Diabetic Friendly (use with caution due to glycemic response)", "Gluten-Free (Oatly uses oats that may have cross-contamination in some regions unless certified GF)"]
+    },
+    "healthier_alternatives": [
+      {
+        "name": "Unsweetened Almond Milk",
+        "benefits": "Much lower calories, lower carbs, zero sugar, though lower protein."
+      },
+      {
+        "name": "Homemade Unfiltered Oat Milk",
+        "benefits": "Contains no stabilizers or acidity regulators."
+      }
+    ]
+  },
+  {
+    "food_id": "diet-coke",
+    "name": "Diet Coke",
+    "ingredients": ["Carbonated Water", "Caramel Color (Class IV)", "Phosphoric Acid", "Aspartame", "Acesulfame Potassium", "Sodium Benzoate (Preservative)", "Caffeine", "Natural Flavors", "Citric Acid"],
+    "health_score": 45,
+    "hidden_ingredients": [
+      {
+        "name": "Aspartame & Acesulfame Potassium",
+        "claim": "Zero Calories / Sugar Free",
+        "explanation": "Contains synthetic non-nutritive sweeteners. While FDA-approved and calorie-free, some clinical studies link high consumption to altered gut microbiomes and sweet cravings."
+      }
+    ],
+    "ingredient_explanations": [
+      {
+        "term": "Caramel Color (Class IV)",
+        "simplified": "A food coloring made by heating carbohydrates in the presence of ammonium and sulfite compounds. Regulated due to trace levels of 4-MEI, a potential carcinogen, but safe at food levels."
+      },
+      {
+        "term": "Phosphoric Acid",
+        "simplified": "A clear acid added to give sodas a sharp, tangy bite. High consumption has been linked to lower bone density and tooth enamel erosion."
+      },
+      {
+        "term": "Aspartame",
+        "simplified": "An artificial sweetener about 200 times sweeter than sugar. Contains phenylalanine, meaning people with the rare genetic disorder PKU must strictly avoid it."
+      }
+    ],
+    "dietary_suitability": {
+      "suitable": ["Vegetarian", "Vegan", "Diabetic Friendly (zero glycemic load)", "Keto"],
+      "unsuitable": ["High Blood Pressure (contains some sodium and caffeine)", "Phenylketonuria (PKU) patients"]
+    },
+    "healthier_alternatives": [
+      {
+        "name": "Plain Carbonated Water with Fresh Lime",
+        "benefits": "100% natural, zero chemicals, zero artificial sweeteners."
+      },
+      {
+        "name": "Stevia-sweetened Natural Sodas (e.g., Zevia)",
+        "benefits": "Sweetened with plant-extracted stevia, no artificial dyes."
+      }
+    ]
+  }
+]

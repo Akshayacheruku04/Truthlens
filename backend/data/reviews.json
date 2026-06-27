@@ -1,0 +1,101 @@
+[
+  {
+    "product_id": "dyson-airwrap",
+    "trust_score": 82,
+    "fake_reviews_percent": 14,
+    "bot_generated_percent": 5,
+    "sponsored_percent": 18,
+    "most_common_complaints": [
+      "Steep learning curve / hard to get curls to hold",
+      "Expensive for what it offers",
+      "Motor stops working if filter isn't cleaned weekly"
+    ],
+    "most_loved_features": [
+      "No extreme heat damage",
+      "Quick styling speed",
+      "Premium build quality and storage case"
+    ],
+    "sample_reviews": [
+      {
+        "text": "Best styling tool I have ever owned. Yes it is expensive, but it saves me time and my hair is so healthy now. No heat damage!",
+        "classification": "Genuine",
+        "author": "Pooja S.",
+        "date": "2026-05-12"
+      },
+      {
+        "text": "I bought this and it is AMAZING! Changed my life completely! Dyson is the best company on earth and everything they make is pure gold. Buy now!",
+        "classification": "Flagged Fake (Hyperbolic)",
+        "author": "BeautyBlogger_99",
+        "date": "2026-06-01"
+      },
+      {
+        "text": "It takes some getting used to. My curls fell flat within an hour the first few times, but using hair mousse helped a lot. Filter needs cleaning very often.",
+        "classification": "Genuine",
+        "author": "Anjali K.",
+        "date": "2026-04-20"
+      }
+    ]
+  },
+  {
+    "product_id": "nike-air-force-1",
+    "trust_score": 91,
+    "fake_reviews_percent": 6,
+    "bot_generated_percent": 2,
+    "sponsored_percent": 4,
+    "most_common_complaints": [
+      "Toe box creases very quickly",
+      "Slightly heavy or blocky walk",
+      "Needs constant cleaning to remain crisp white"
+    ],
+    "most_loved_features": [
+      "Classic, goes with any outfit",
+      "Excellent sole padding and support",
+      "Extremely durable rubber outsole"
+    ],
+    "sample_reviews": [
+      {
+        "text": "Can never go wrong with Air Force 1s. Fits true to size, looks incredibly clean. Just make sure to get crease protectors.",
+        "classification": "Genuine",
+        "author": "Rohan D.",
+        "date": "2026-05-24"
+      },
+      {
+        "text": "This sneaker is the worst, sole came off in 2 days. Total fake product.",
+        "classification": "Genuine (Disgruntled)",
+        "author": "Vikram M.",
+        "date": "2026-06-11"
+      }
+    ]
+  },
+  {
+    "product_id": "nutella",
+    "trust_score": 88,
+    "fake_reviews_percent": 8,
+    "bot_generated_percent": 3,
+    "sponsored_percent": 12,
+    "most_common_complaints": [
+      "Very high sugar (half of the jar is sugar)",
+      "Uses palm oil instead of healthier oils",
+      "Difficult to scrape the last bit from the jar design"
+    ],
+    "most_loved_features": [
+      "Inimitable rich hazelnut flavor",
+      "Extremely smooth spreadability",
+      "Pairs perfectly with pancakes, bread, and fruits"
+    ],
+    "sample_reviews": [
+      {
+        "text": "Absolutely love it, standard breakfast favorite. Spread is so creamy and delicious.",
+        "classification": "Genuine",
+        "author": "Sneha P.",
+        "date": "2026-03-10"
+      },
+      {
+        "text": "Please read the label - this is practically frosting, not health food. Over 50% sugar. Highly recommend switching to cocoa almond butter.",
+        "classification": "Genuine",
+        "author": "NutriCheck_India",
+        "date": "2026-05-30"
+      }
+    ]
+  }
+]

@@ -1,0 +1,28 @@
+# Python cache and environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Node packages and locks
+node_modules/
+npm-debug.log*
+
+# Application configurations and keys
+.env
+backend/.env
+
+# Local databases and uploads
+backend/chroma_db/
+backend/temp_uploads/
+
+# Private user data files
+backend/data/users.json
+backend/data/history.json
+
+# Build outputs
+frontend/dist/

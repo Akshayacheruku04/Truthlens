@@ -1,0 +1,50 @@
+[
+  {
+    "claim_id": "turmeric-cancer",
+    "claim": "Does turmeric cure cancer?",
+    "status": "False",
+    "evidence_strength": "Weak",
+    "confidence_score": 92,
+    "scientific_explanation": "While curcumin (the active compound in turmeric) shows anti-inflammatory and anti-oxidant properties in petri dishes and animal studies, there is zero peer-reviewed clinical trial evidence showing that eating turmeric or taking curcumin supplements can cure cancer in humans. Turmeric cannot replace conventional cancer treatments.",
+    "benefits": ["Powerful antioxidant properties", "Reduces inflammation in mild joint pain", "Improves general digestive health"],
+    "risks_and_side_effects": ["High doses can cause stomach upset, nausea, or diarrhea", "May increase risk of kidney stones due to high oxalates"],
+    "drug_interactions": ["Blood thinners (e.g., Warfarin, Aspirin): increases bleeding risk", "Diabetes medications: may cause blood sugar to drop too low", "Chemotherapy drugs: can sometimes interfere with cell-death mechanisms of cancer treatments"],
+    "evidence_cards_summary": "4 Major clinical trials, 12 Laboratory reviews, WHO & CDC statements confirm that curcumin bio-availability is too low to act as an systemic cancer cure in humans."
+  },
+  {
+    "claim_id": "lemon-water-fat",
+    "claim": "Does lemon water reduce fat?",
+    "status": "False",
+    "evidence_strength": "Weak",
+    "confidence_score": 95,
+    "scientific_explanation": "Lemon water does not contain any active compounds that directly burn fat cells or speed up metabolism. The fat loss associated with drinking lemon water typically occurs because people replace high-calorie drinks (like soda or juice) with water, leading to a calorie deficit, and stay better hydrated.",
+    "benefits": ["Excellent source of Vitamin C", "Encourages daily hydration", "Improves skin health and digestion through water intake"],
+    "risks_and_side_effects": ["Citric acid can erode tooth enamel over time (recommend using a straw)", "Can trigger acid reflux in sensitive individuals"],
+    "drug_interactions": ["None reported in moderate dietary quantities"],
+    "evidence_cards_summary": "Nutrition research reviews published in journals like clinical nutrition confirm that lemon juice has no lipolytic (fat-burning) properties in human trials."
+  },
+  {
+    "claim_id": "ashwagandha-safe",
+    "claim": "Is ashwagandha safe?",
+    "status": "Partially Supported",
+    "evidence_strength": "Moderate",
+    "confidence_score": 88,
+    "scientific_explanation": "Ashwagandha (Withania somnifera) is generally safe for most healthy adults when used short-term (up to 3 months) for stress and anxiety reduction. However, its long-term safety profile is not well-established, and it can cause side effects like drowsiness, upset stomach, or rare cases of liver injury. It is unsafe for pregnant women as it may cause early contractions.",
+    "benefits": ["Reduces cortisol (stress hormone) levels", "Improves sleep quality and anxiety symptoms", "May support cognitive function and muscle recovery"],
+    "risks_and_side_effects": ["Upset stomach, diarrhea, and vomiting", "Large doses can cause drowsiness", "Rare reports of reversible liver injury"],
+    "drug_interactions": ["Immunosuppressants: ashwagandha can boost immune system, countering these drugs", "Sedatives: may increase drowsiness and fatigue", "Thyroid medications: may increase thyroid hormone production"],
+    "evidence_cards_summary": "15+ Randomized controlled trials (RCTs) confirm significant cortisol reduction, but highlight liver warning labels and lack of long-term safety databases."
+  },
+  {
+    "claim_id": "honey-cough",
+    "claim": "Can honey cure cough?",
+    "status": "True",
+    "evidence_strength": "Strong",
+    "confidence_score": 90,
+    "scientific_explanation": "Clinical research shows that honey acts as a natural demulcent (substance that forms a soothing film over the throat), reducing throat irritation and coughing. In pediatric trials, a single dose of honey was found to be as effective, or more effective, than common over-the-counter cough suppressants like dextromethorphan.",
+    "benefits": ["Soothes sore throat and reduces dry cough frequency", "Rich in natural antioxidants and antibacterial enzymes", "Safe alternative to cough medicines for children older than 1 year"],
+    "risks_and_side_effects": ["Infant Botulism: Honey must NEVER be given to infants under 12 months as their digestive systems cannot handle botulinum spores", "High sugar content"],
+    "drug_interactions": ["No known significant drug interactions"],
+    "evidence_cards_summary": "WHO recommendations and pediatric clinical reviews suggest honey as a primary demulcent for acute cough, outperforming placebos."
+  }
+]
